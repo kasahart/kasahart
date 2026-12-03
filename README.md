@@ -31,7 +31,6 @@ Drawing on that hands-on experience, I build open-source tools that make sound a
 | [**LALMsArena**](https://github.com/kasahart/LALMsArena) | An open-source benchmark & playground for comparing local Large Audio Language Models.<br>ローカルで動く大規模音声言語モデル（LALM）の比較ベンチマーク |
 | [**audio-ai-weekly**](https://github.com/kasahart/audio-ai-weekly) | Automatically collects and analyzes arXiv cs.SD / eess.AS papers every week and publishes them on GitHub Pages.<br>arXiv の音響系論文を毎週自動収集・分析して公開 |
 | [**SoundDiffSep**](https://github.com/kasahart/SoundDiffSep) | A sound source separation method based on sound pressure differences.<br>音圧差に基づく音源分離手法 |
-| [**asd-experiments**](https://github.com/kasahart/asd-experiments) | Experiment code for DCASE 2026 Task 2 anomalous sound detection, with marimo apps and articles.<br>DCASE 2026 Task 2 異常音検知の実験コード |
 
 ## ✍️ Writing / 執筆記事 (Zenn, Japanese)
 

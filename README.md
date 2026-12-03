@@ -1,8 +1,8 @@
 # Hi, I'm kasahart 👋
 
-**音響 AI エンジニア** — 異常音検知 / 音源分離 / Audio Foundation Models
+**音響 AI エンジニア** — 異常音検知 / 音源分離
 
-自動車業界で、音響計測・異音検査・機械学習を使った音響解析の研究開発に携わってきました（学会論文賞の受賞歴あり）。
+自動車業界で、音響計測・異音検査・機械学習を使った音響解析の研究開発に携わってきました。
 現場で得た知見をもとに、音や振動のデータを扱いやすくする OSS を開発しています。AI エージェントと一緒に、個人で OSS 開発や週末研究も進めています。
 
 [![X](https://img.shields.io/badge/-@rtrhsk-000000?style=flat&logo=x&logoColor=white)](https://x.com/rtrhsk)
@@ -15,7 +15,7 @@
 
 - **Anomalous Sound Detection** — 機械の「いつもと違う音」の検知（DCASE Task 2）
 - **Sound Source Separation** — マイクロホン信号からの目的音・異音の分離
-- **Audio Foundation Models / LALMs** — 音を「聴く」大規模モデルの評価と活用
+- **Using Audio Foundation Models / LALMs** — 音声言語モデルをローカルで動かして試せる環境づくり
 - **AI Agent-driven Development** — AI エージェントと進める OSS 開発・研究
 
 ## 🚀 Featured Projects

@@ -32,13 +32,10 @@ Drawing on that hands-on experience, I build open-source tools that make sound a
 | [**audio-ai-weekly**](https://github.com/kasahart/audio-ai-weekly) | Automatically collects and analyzes arXiv cs.SD / eess.AS papers every week and publishes them on GitHub Pages.<br>arXiv の音響系論文を毎週自動収集・分析して公開 |
 | [**SoundDiffSep**](https://github.com/kasahart/SoundDiffSep) | A sound source separation method based on sound pressure differences.<br>音圧差に基づく音源分離手法 |
 
-## ✍️ Writing / 執筆記事 (Zenn, Japanese)
+## ✍️ Writing / 執筆記事
 
-- [How do we find a machine's "unusual sound"? — Anomalous sound detection through DCASE 2026 (Part 1)](https://zenn.dev/kasahart/articles/kasahart-20260919-dcase2026-asd-01)<br>機械の「いつもと違う音」をどう見つけるか — DCASE 2026から考える異常音検知の現在地
-- [Does denoising improve anomalous sound detection? — DCASE 2026 (Part 2)](https://zenn.dev/kasahart/articles/kasahart-20260919-dcase2026-asd-02)<br>ノイズ除去で音をきれいにすると、異常検知は良くなるか？ — DCASE 2026から考える異常音検知 第2回
-- [I built an OSS library to handle audio data intuitively, pandas-style](https://zenn.dev/kasahart/articles/kasahart-20260307-wandas-1)<br>音データを pandas ライクに直感的に扱えるOSSライブラリを作ってみた
-- [Designing AI agents to keep solo OSS development from stalling — the wandas case](https://zenn.dev/kasahart/articles/kasahart-20260315-wandas-2)<br>1人OSS開発を『詰ませない』ためのAIエージェント設計 - wandas 開発の実践例
-- [Audio AI that "listens": LALMsArena, an OSS to compare local LALMs](https://zenn.dev/kasahart/articles/kasahart-20260419-audio-llm-arena)<br>Audio AIは「聴く」時代へ。ローカルで動くLALMsをまとめて比較できるOSS「LALMsArena」を作った
+I write about audio AI and OSS development on [Zenn](https://zenn.dev/kasahart) (in Japanese).<br>
+音響 AI や OSS 開発に関する記事を [Zenn](https://zenn.dev/kasahart) で書いています。
 
 ## 🛠 Tech Stack / 使用技術
 
